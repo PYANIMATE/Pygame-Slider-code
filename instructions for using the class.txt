@@ -1,0 +1,12 @@
+Once you have created the slider object there are two methods that you can call, the first one is "update_slider" and the second one is "draw_slider". The draw function just draws all the slider along with 
+the current value of the slider on to the screen. You need to call "update slider" fucntion insdie your game loop. This functon takes care of all the mouse draging and adjusting the values based on it.
+
+Finally, you may have to adjest the minimum value and maximum value to match your desired range. I tried to fix the issue but didn't find a nice solution to the issue. I though adjesting the values will 
+probably get the job done. 
+
+In order to use this in you project, all you have to do is include this file next to you main file or include the code in a separate folder that contains all the modules that you use. Feel free to improve my 
+project and make your own improved versions of this. 
+
+I have also included a test code so that you can view the working of the slider. 
+
+Happy Coding! 
